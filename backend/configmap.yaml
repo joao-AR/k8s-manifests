@@ -1,0 +1,6 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: "db-config" # Alterado para refletir que é um config
+data:
+  DATABASE_URL: "postgresql://postgres:docker@db:5432/projectdb"
